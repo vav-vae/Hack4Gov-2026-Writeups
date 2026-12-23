@@ -1,5 +1,6 @@
 # Hack4Gov 5 · Western Visayas 2026
 
+- [SweeperSwipper — Networking, 50 points](Networking/SweeperSwipper/README.md)
 - [Domeng’s Logic — Networking, 100 points](Networking/Domengs-Logic/README.md)
 - [Quantum Echoes](#quantum-echoes-at-hack4gov-5--western-visayas-2026)
 
