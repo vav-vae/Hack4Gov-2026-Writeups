@@ -1,6 +1,10 @@
 # Quantum Echoes at Hack4Gov 5 — Western Visayas, 2026
 
-**By Bobss** · [Original challenge](https://cert1234.github.io/Quantum-Echoes/) · [Read on Medium](https://medium.com/p/126165827125)
+**By Bobss** · [Read on Medium](https://medium.com/p/126165827125)
+
+**Quantum Echoes challenge website**
+
+<https://cert1234.github.io/Quantum-Echoes/>
 
 It’s 2145. An AI named Lumen has leaked a message from a quantum experiment conducted 120 years earlier. The strange thing about the message? Only half of it looks like someone tried to type a sentence.
 
