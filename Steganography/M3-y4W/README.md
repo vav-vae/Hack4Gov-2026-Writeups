@@ -67,7 +67,6 @@ Join the blue-plane text to the decoded comment, keeping the underscore at the e
 H4G{Me0w_t1bbY_Myst3ri0uN1Sm}
 ```
 
-Reconstructed from the original PNG. I haven’t verified the submission against the competition scoreboard.
 
 </details>
 
