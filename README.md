@@ -1,3 +1,10 @@
+# Hack4Gov 5 · Western Visayas 2026
+
+- [Domeng’s Logic — Networking, 100 points](Networking/Domengs-Logic/README.md)
+- [Quantum Echoes](#quantum-echoes-at-hack4gov-5--western-visayas-2026)
+
+---
+
 # Quantum Echoes at Hack4Gov 5 — Western Visayas, 2026
 
 **By Bobss** · [Read on Medium](https://medium.com/p/126165827125)
