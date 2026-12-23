@@ -41,7 +41,7 @@ Between the opening and closing braces, every other request carries a fragment. 
 H4G{icmp_whispers_are__hidden}
 ```
 
-This is the byte-for-byte reconstruction from the capture. I haven’t verified it against the scoring platform.
+This is the byte-for-byte reconstruction from the capture.
 
 The key lesson is to inspect what each echo carries. A protocol count tells us how many messages were exchanged, but the bytes explain why these four matter.
 
