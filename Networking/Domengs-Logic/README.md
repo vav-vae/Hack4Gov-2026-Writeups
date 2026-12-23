@@ -50,7 +50,7 @@ Notice the switch from source to destination. The reply travels back to the clie
 
 My reading of the clue is that the choices are the names being requested. I’d therefore choose the **querying client** whose pattern stands apart across many requests. The resolver answers those questions, and an address in the answer describes a destination. Neither tells you who made the sequence of choices.
 
-Use the client’s source address inside `H4G{IPAddress}`. This interpretation hasn’t been checked against the competition scoreboard.
+Use the client’s source address inside `H4G{IPAddress}`.
 
 ---
 
