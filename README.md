@@ -1,6 +1,7 @@
 # Hack4Gov 5 · Western Visayas 2026
 
 - [M3-y4W — Steganography, 100 points](Steganography/M3-y4W/README.md)
+- [happydog.jpeg — Steganography notes, unsolved (brief unconfirmed)](Steganography/happydog/README.md)
 - [SweeperSwipper — Networking, 50 points](Networking/SweeperSwipper/README.md)
 - [The Silent Traffic — Networking, 30 points](Networking/The-Silent-Traffic/README.md)
 - [Domeng’s Logic — Networking, 100 points](Networking/Domengs-Logic/README.md)
